@@ -11,7 +11,7 @@ I audit multi-turn AI agents and build deterministic verification and simulation
 
 ### Optimization & operational data
 
-Before focusing on AI evaluation and data science, I spent over a decade in large-scale demand planning, purchasing, and global travel-retail logistics across SAP and Oracle ERP environments. Working under real inventory constraints taught me how easily clean-looking code or analytical queries fail on boundary conditions, skewed distributions, and silent business rules—a lens I apply directly when stress-testing AI systems.
+Before focusing on AI evaluation and data science, I spent over a decade in large-scale demand planning, purchasing, and global travel-retail logistics across high-volume enterprise operations. Working under real inventory constraints taught me how easily clean-looking code or analytical queries fail on boundary conditions, skewed distributions, and silent business rules—a lens I apply directly when stress-testing AI systems.
 
 ### Projects
 
