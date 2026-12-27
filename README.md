@@ -1,4 +1,4 @@
-### Hi, I'm Leticia 👋
+### Hi, I'm Leticia (Lettie)👋
 
 I audit multi-turn AI agents and build deterministic verification and simulation tools where mathematical invariants—not surface fluency—decide whether code works.
 
