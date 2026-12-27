@@ -13,12 +13,13 @@ I audit multi-turn AI agents and build deterministic verification and simulation
 
 Before focusing on AI evaluation and data science, I spent over a decade in large-scale demand planning, purchasing, and global travel-retail logistics across SAP and Oracle ERP environments. Working under real inventory constraints taught me how easily clean-looking code or analytical queries fail on boundary conditions, skewed distributions, and silent business rules—a lens I apply directly when stress-testing AI systems.
 
-
 ### Projects
 
-- **combinatorial-covering-monte-carlo** — Greedy bitmask Set Cover optimizer paired with a batched `uint8` NumPy Monte Carlo engine to evaluate match-rate distributions across constrained covering designs `C(v, k, t)`. Analytically cross-checked against the exact hypergeometric distribution, with automated `pytest` unit tests on GitHub Actions CI.
+- **[combinatorial-covering-monte-carlo](https://github.com/leticiacosta-tech/combinatorial-covering-monte-carlo)** — Greedy bitmask Set Cover optimizer paired with a batched `uint8` NumPy Monte Carlo engine (`1,000,000` trials) to evaluate match-rate distributions across constrained covering designs `C(v, k, t)`. Analytically cross-checked against the exact hypergeometric distribution, with `12` `pytest` unit tests on GitHub Actions CI.
 
 ### Currently building
+
+- **ops-rag-eval** — Containerized FastAPI, PostgreSQL, and LangGraph RAG pipeline over conflicting operational policies, featuring a deterministic evaluation layer that scores retrieval precision, citation faithfulness, and numerical hallucination rates.
 
 - **sql-trap-bench** — Deterministic DuckDB benchmark testing whether coding agents respect silent operational rules (fan-out joins, temporal leakage, partial reversals) in analytical SQL and Python, scored against ground-truth tables without an LLM judge
 
