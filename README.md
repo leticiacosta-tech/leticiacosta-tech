@@ -11,7 +11,8 @@ I audit multi-turn AI agents and build deterministic verification and simulation
 
 ### Optimization & operational data
 
-Before focusing on AI evaluation and data science, I spent eight years in large-scale demand planning, purchasing, and retail logistics across SAP and Oracle ERP environments. Working under real inventory constraints taught me how easily clean-looking code or analytical queries fail on boundary conditions, skewed distributions, and silent business rules—a lens I apply directly when stress-testing AI systems.
+Before focusing on AI evaluation and data science, I spent ten years in large-scale demand planning, purchasing, and global travel-retail logistics across SAP and Oracle ERP environments. Working under real inventory constraints taught me how easily clean-looking code or analytical queries fail on boundary conditions, skewed distributions, and silent business rules—a lens I apply directly when stress-testing AI systems.
+
 
 ### Projects
 
@@ -27,6 +28,6 @@ Before focusing on AI evaluation and data science, I spent eight years in large-
 
 ### Why my background matters
 
-Planning inventory and demand for high-stakes operations—including official licensed retail stores during the Rio 2016 Olympic Games—trained me to test models against hard mathematical and operational constraints. In AI evaluation, that translates into catching solutions that read well in prose or compile cleanly, yet break quantitatively on real-world inputs.
+Managing demand planning for a leading global travel retailer—including official licensed stores operated by the company during the Rio 2016 Olympic Games—trained me to test models against hard mathematical and operational constraints. In AI evaluation, that translates into catching solutions that read well in prose or compile cleanly, yet break quantitatively on real-world inputs.
 
 📍 Rio de Janeiro, Brazil
