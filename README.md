@@ -1,16 +1,32 @@
-## Hi there 👋
+### Hi, I'm Leticia 👋
 
-<!--
-**leticiacosta-tech/leticiacosta-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I audit multi-turn AI agents and build deterministic verification and simulation tools where mathematical invariants—not surface fluency—decide whether code works.
 
-Here are some ideas to get you started:
+### What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Audit multi-turn LLM and coding-agent execution traces across tool calls, intermediate state, and final outputs to isolate subtle failure modes
+- Review and debug AI-generated code in Python, R, and SQL, checking statistical validity, numerical stability, and edge-case handling beyond syntax
+- Design golden specifications, weighted rubrics, and adversarial test cases for RLHF, SFT, and AI benchmark quality assurance
+- Build vectorized optimization and simulation pipelines in Python (`NumPy`, `SciPy`, `pandas`) backed by automated `pytest` suites and CI
+
+### Optimization & operational data
+
+Before focusing on AI evaluation and data science, I spent eight years in large-scale demand planning, purchasing, and retail logistics across SAP and Oracle ERP environments. Working under real inventory constraints taught me how easily clean-looking code or analytical queries fail on boundary conditions, skewed distributions, and silent business rules—a lens I apply directly when stress-testing AI systems.
+
+### Projects
+
+- **combinatorial-covering-monte-carlo** — Greedy bitmask Set Cover optimizer paired with a batched `uint8` NumPy Monte Carlo engine to evaluate match-rate distributions across constrained covering designs `C(v, k, t)`. Analytically cross-checked against the exact hypergeometric distribution, with automated `pytest` unit tests on GitHub Actions CI.
+
+### Currently building
+
+- **sql-trap-bench** — Deterministic DuckDB benchmark testing whether coding agents respect silent operational rules (fan-out joins, temporal leakage, partial reversals) in analytical SQL and Python, scored against ground-truth tables without an LLM judge
+
+**Stack:** Python, R, SQL, NumPy, SciPy, pandas, Scikit-learn, FastAPI, pytest, LangChain, LangGraph, Docker, Git, BigQuery, GCP
+
+**Domains:** AI benchmark auditing, multi-turn agent evaluation, RLHF & SFT, combinatorial optimization, Monte Carlo simulation, demand forecasting, multilingual data quality (PT/EN/ES)
+
+### Why my background matters
+
+Planning inventory and demand for high-stakes operations—including official licensed retail stores during the Rio 2016 Olympic Games—trained me to test models against hard mathematical and operational constraints. In AI evaluation, that translates into catching solutions that read well in prose or compile cleanly, yet break quantitatively on real-world inputs.
+
+📍 Rio de Janeiro, Brazil
