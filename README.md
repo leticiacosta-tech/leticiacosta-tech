@@ -15,6 +15,9 @@ Before focusing on AI evaluation and data science, I spent over a decade in larg
 
 ### Projects
 
+- **[ops-rag-eval](https://github.com/leticiacosta-tech/ops-rag-eval)** ![Tests](https://github.com/leticiacosta-tech/ops-rag-eval/actions/workflows/tests.yml/badge.svg)  
+  Containerized **FastAPI** RAG microservice and deterministic evaluation suite fusing **Okapi BM25 + TF-IDF (RRF)** inside a 4-node stateful graph to resolve superseded policy amendments, route cold-chain/hazmat exceptions, enforce out-of-scope abstention, and audit numeric/citation faithfulness.
+
 - **[demand-forecast-api](https://github.com/leticiacosta-tech/demand-forecast-api)** ![Tests](https://github.com/leticiacosta-tech/demand-forecast-api/actions/workflows/tests.yml/badge.svg)  
   Containerized **FastAPI** microservice combining **DuckDB SQL** calendar-spine reconstruction, causal stockout-censoring imputation, and **Quantile HistGradientBoosting** (`P10`/`P50`/`P90`) forecasts evaluated via 4-fold expanding walk-forward S&OP backtesting (`WAPE`, `MASE`, `Bias %`).
 
@@ -26,8 +29,6 @@ Before focusing on AI evaluation and data science, I spent over a decade in larg
 
 
 ### Currently building
-
-- **ops-rag-eval** — Containerized FastAPI, PostgreSQL, and LangGraph RAG pipeline over conflicting operational policies, featuring a deterministic evaluation layer that scores retrieval precision, citation faithfulness, and numerical hallucination rates.
 
 - **sql-trap-bench** — Deterministic DuckDB benchmark testing whether coding agents respect silent operational rules (fan-out joins, temporal leakage, partial reversals) in analytical SQL and Python, scored against ground-truth tables without an LLM judge
 
