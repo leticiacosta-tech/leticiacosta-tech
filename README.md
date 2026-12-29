@@ -15,6 +15,9 @@ Before focusing on AI evaluation and data science, I spent over a decade in larg
 
 ### Projects
 
+- **[demand-forecast-api](https://github.com/leticiacosta-tech/demand-forecast-api)** ![Tests](https://github.com/leticiacosta-tech/demand-forecast-api/actions/workflows/tests.yml/badge.svg)  
+  Containerized **FastAPI** microservice combining **DuckDB SQL** calendar-spine reconstruction, causal stockout-censoring imputation, and **Quantile HistGradientBoosting** (`P10`/`P50`/`P90`) forecasts evaluated via 4-fold expanding walk-forward S&OP backtesting (`WAPE`, `MASE`, `Bias %`).
+
 - **[retail-demand-inventory-optimization](https://github.com/leticiacosta-tech/retail-demand-inventory-optimization)** ![Tests](https://github.com/leticiacosta-tech/retail-demand-inventory-optimization/actions/workflows/tests.yml/badge.svg)  
   Stochastic 365-day retail SKU simulator modeling seasonal Gamma-Poisson count demand, promotional lifts, stockout censoring, MOQ/case-pack constraints, and lognormal supplier lead times to benchmark dynamic probabilistic safety stock against static spreadsheet rules.
 
