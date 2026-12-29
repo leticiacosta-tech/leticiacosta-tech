@@ -15,8 +15,14 @@ Before focusing on AI evaluation and data science, I spent over a decade in larg
 
 ### Projects
 
+- **[benchmark-harness-qa](https://github.com/leticiacosta-tech/benchmark-harness-qa)** ![Tests](https://github.com/leticiacosta-tech/benchmark-harness-qa/actions/workflows/ci.yml/badge.svg)  
+  Deterministic post-training QA harness executing AST operator-flip mutation testing, float-tolerance and signature checks, canonical test-AST diffing, and trajectory auditing to catch false-positive unit tests, hallucinated completions, and agent reward hacking before SFT/RLHF scoring.
+
 - **[ops-rag-eval](https://github.com/leticiacosta-tech/ops-rag-eval)** ![Tests](https://github.com/leticiacosta-tech/ops-rag-eval/actions/workflows/tests.yml/badge.svg)  
   Containerized **FastAPI** RAG microservice and deterministic evaluation suite fusing **Okapi BM25 + TF-IDF (RRF)** inside a 4-node stateful graph to resolve superseded policy amendments, route cold-chain/hazmat exceptions, enforce out-of-scope abstention, and audit numeric/citation faithfulness.
+
+ - **[agentic-ops-orchestrator](https://github.com/leticiacosta-tech/agentic-ops-orchestrator)** ![Tests](https://github.com/leticiacosta-tech/agentic-ops-orchestrator/actions/workflows/tests.yml/badge.svg)  
+  Containerized **LangGraph** and **FastAPI** tool-calling agent microservice featuring **Pydantic v2** tool contracts, duplicate-call circuit breakers, direct/indirect prompt-injection guardrails, resumable **Human-in-the-Loop (HITL)** approval endpoints, and a 10-scenario deterministic execution-trace evaluation suite.
 
 - **[demand-forecast-api](https://github.com/leticiacosta-tech/demand-forecast-api)** ![Tests](https://github.com/leticiacosta-tech/demand-forecast-api/actions/workflows/tests.yml/badge.svg)  
   Containerized **FastAPI** microservice combining **DuckDB SQL** calendar-spine reconstruction, causal stockout-censoring imputation, and **Quantile HistGradientBoosting** (`P10`/`P50`/`P90`) forecasts evaluated via 4-fold expanding walk-forward S&OP backtesting (`WAPE`, `MASE`, `Bias %`).
