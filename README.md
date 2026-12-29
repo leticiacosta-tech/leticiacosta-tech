@@ -15,7 +15,12 @@ Before focusing on AI evaluation and data science, I spent over a decade in larg
 
 ### Projects
 
-- **[combinatorial-covering-monte-carlo](https://github.com/leticiacosta-tech/combinatorial-covering-monte-carlo)** — Greedy bitmask Set Cover optimizer paired with a batched `uint8` NumPy Monte Carlo engine (`1,000,000` trials) to evaluate match-rate distributions across constrained covering designs `C(v, k, t)`. Analytically cross-checked against the exact hypergeometric distribution, with `12` `pytest` unit tests on GitHub Actions CI.
+- **[retail-demand-inventory-optimization](https://github.com/leticiacosta-tech/retail-demand-inventory-optimization)** ![Tests](https://github.com/leticiacosta-tech/retail-demand-inventory-optimization/actions/workflows/tests.yml/badge.svg)  
+  Stochastic 365-day retail SKU simulator modeling seasonal Gamma-Poisson count demand, promotional lifts, stockout censoring, MOQ/case-pack constraints, and lognormal supplier lead times to benchmark dynamic probabilistic safety stock against static spreadsheet rules.
+
+- **[combinatorial-covering-monte-carlo](https://github.com/leticiacosta-tech/combinatorial-covering-monte-carlo)** ![CI](https://github.com/leticiacosta-tech/combinatorial-covering-monte-carlo/actions/workflows/ci.yml/badge.svg)  
+  High-performance greedy bitmask Set Cover optimizer paired with a memory-bounded, batched `uint8` NumPy Monte Carlo engine ($10^6$ trials) to evaluate subset coverage trade-offs under probabilistic uncertainty.
+
 
 ### Currently building
 
