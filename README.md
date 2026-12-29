@@ -6,7 +6,7 @@ I bring 10+ years of experience in retail demand planning and inventory operatio
 
 ### What I Do
 
-- **Applied AI Engineering** Build AI applications and agents using FastAPI and LangGraph, integrating tools, structured data extraction, and human approval workflows.
+- **Applied AI Engineering:** Build AI applications and agents using FastAPI and LangGraph, integrating tools, structured data extraction, and human approval workflows.
 - **LLM Benchmark & Post-Training QA:** Evaluate AI agents and coding models by reviewing execution traces, testing generated code, and identifying issues in accuracy, reliability, and edge cases.
 - **Machine Learning & Forecasting:** Develop forecasting models, statistical simulations, and monitoring tools for demand planning and data-driven decision-making.
 
