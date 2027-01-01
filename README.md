@@ -33,6 +33,13 @@ I bring 10+ years of experience in retail demand planning and inventory operatio
 - **[rlhf-preference-dataset-qa](https://github.com/leticiacosta-tech/rlhf-preference-dataset-qa)** ![Tests](https://github.com/leticiacosta-tech/rlhf-preference-dataset-qa/actions/workflows/tests.yml/badge.svg)  
   Developed a pipeline to validate preference datasets (**NumPy**, **SciPy**, **DuckDB SQL**, **Pydantic v2**) combining 64-permutation **MinHash + 4-gram decontamination**, **Krippendorff's $\alpha$** rater reliability pruning, **Mann-Whitney $U$** verbosity-bias diagnostics, and SQL rubric/safety invariant checks.
 
+- **[sql-ast-eval-auditor](https://github.com/leticiacosta-tech/sql-ast-eval-auditor)** ![CI](https://github.com/leticiacosta-tech/sql-ast-eval-auditor/actions/workflows/ci.yml/badge.svg)  
+  Deterministic **Text-to-SQL** benchmark auditor combining **sqlglot** AST static analysis (read-only gating, anti-pattern linting, and point-in-time temporal filter guards) with multi-fixture **SQLite** execution equivalence across `NULL` and zero-row edge cases.
+
+- **[llm-judge-calibration-kit](https://github.com/leticiacosta-tech/llm-judge-calibration-kit)** ![CI](https://github.com/leticiacosta-tech/llm-judge-calibration-kit/actions/workflows/ci.yml/badge.svg)  
+  Vectorized **NumPy** statistical calibration toolkit for **LLM-as-a-Judge** evaluators featuring Rogan-Gladen prevalence debiasing, stratified bootstrap confidence intervals, Cohen's Kappa agreement, and pairwise `(A, B)` / `(B, A)` position and verbosity bias audits.
+  
+
 #### Machine Learning & Forecasting
 
 - **[demand-forecast-api](https://github.com/leticiacosta-tech/demand-forecast-api)** ![Tests](https://github.com/leticiacosta-tech/demand-forecast-api/actions/workflows/tests.yml/badge.svg)  
